@@ -59,9 +59,11 @@
 /vendor/bin/hw/motorola\.hardware\.camera\.desktop@2\.0-service                             u:object_r:hal_cameradesktop_default_exec:s0
 /vendor/bin/vl53l1_daemon                                                                   u:object_r:vendor_vl53l1_exec:s0
 /vendor/lib64/libanc_hdr.*\.so                                                              u:object_r:same_process_hal_file:s0
+/vendor/lib64/libanc_sn.*\.so                                                               u:object_r:same_process_hal_file:s0
 /vendor/lib64/libarc\.ion\.so                                                               u:object_r:same_process_hal_file:s0
 /vendor/lib64/libarcsoft_.*\.so                                                             u:object_r:same_process_hal_file:s0
 /vendor/lib64/libipebpsstriping\.so                                                         u:object_r:same_process_hal_file:s0
+/vendor/lib64/libmpbase\.so                                                                u:object_r:same_process_hal_file:s0
 /vendor/lib64/libportrait_repair_ppl3_ocl\.so                                               u:object_r:same_process_hal_file:s0
 
 # Capsense
