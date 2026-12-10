@@ -10,6 +10,7 @@
 #include <log/log.h>
 #include <utils/SystemClock.h>
 
+#include <algorithm>
 #include <cmath>
 
 namespace {

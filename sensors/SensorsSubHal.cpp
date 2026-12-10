@@ -10,6 +10,8 @@
 #include <cutils/properties.h>
 #include <log/log.h>
 
+#include <sstream>
+
 using ::android::hardware::sensors::V2_1::implementation::ISensorsSubHal;
 using ::android::hardware::sensors::V2_1::subhal::implementation::SensorsSubHal;
 
